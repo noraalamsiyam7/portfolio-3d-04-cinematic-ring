@@ -1,85 +1,202 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Farhan Ahmed — Photographer & Filmmaker | Portfolio 3D 04 Cinematic Ring (Demo)</title>
-<meta name="description" content="Demo portfolio 04: Cinematic Ring. Wedding and brand stories shot with cinema light, delivered as galleries clients love to share.">
-<meta property="og:title" content="Farhan Ahmed — Photographer & Filmmaker"><meta property="og:description" content="Wedding and brand stories shot with cinema light, delivered as galleries clients love to share."><meta property="og:type" content="website">
-<style>:root{--bg:#0a0a0a;--panel:rgba(28,28,28,.78);--ink:#fff7ed;--muted:#d6c7b2;--accent:#f59e0b;--accent2:#ef4444;--font:Georgia,serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);overflow-x:hidden}
-a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
-header{position:fixed;inset:0 0 auto;z-index:20;backdrop-filter:blur(16px);background:color-mix(in srgb,var(--bg) 72%,transparent);border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}.logo{font-weight:900;letter-spacing:.02em}.logo b{color:var(--accent)}
-.links{display:flex;gap:20px;font-size:15px;color:var(--muted)}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border-radius:999px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#08110a;font-weight:800;border:0;box-shadow:0 14px 34px color-mix(in srgb,var(--accent) 38%,transparent)}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 28%,transparent);box-shadow:none}
-.hero{min-height:100svh;display:grid;align-items:center;padding:118px 0 72px;position:relative;isolation:isolate}
-#scene{position:absolute;inset:0;width:100%;height:100%;z-index:-2;opacity:.95}.hero:after{content:'';position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(transparent,var(--bg));z-index:-1}
-.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:8px 13px;border-radius:999px;background:var(--panel);border:1px solid color-mix(in srgb,var(--ink) 16%,transparent);color:var(--muted);font-size:14px}
-.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 18px var(--accent)}
-h1{font-size:clamp(44px,8vw,96px);line-height:.95;margin:22px 0 16px;letter-spacing:-.04em;max-width:900px}h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:clamp(18px,2.4vw,24px);line-height:1.55;color:var(--muted);max-width:720px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:42px;max-width:760px}.stat,.card{background:var(--panel);border:1px solid color-mix(in srgb,var(--ink) 15%,transparent);border-radius:22px;padding:20px;backdrop-filter:blur(14px)}
-.stat strong{font-size:30px;display:block}.stat span,.card p{color:var(--muted);line-height:1.6}
-section{padding:84px 0}h2{font-size:clamp(32px,5vw,56px);letter-spacing:-.03em;margin:0 0 14px}.sub{color:var(--muted);font-size:18px;line-height:1.65;max-width:760px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.card{transform-style:preserve-3d;transition:transform .35s ease,border-color .35s}.card:hover{transform:perspective(900px) rotateX(4deg) rotateY(-5deg) translateY(-6px);border-color:var(--accent)}
-.thumb{height:170px;border-radius:16px;margin-bottom:18px;background:radial-gradient(circle at 25% 20%,var(--accent),transparent 34%),radial-gradient(circle at 80% 30%,var(--accent2),transparent 38%),linear-gradient(135deg,color-mix(in srgb,var(--accent) 55%,#111),color-mix(in srgb,var(--accent2) 55%,#111));position:relative;overflow:hidden}
-.thumb:after{content:attr(data-n);position:absolute;right:16px;bottom:8px;font-size:64px;font-weight:900;color:rgba(255,255,255,.35)}
-.tag{display:inline-block;padding:6px 10px;border-radius:999px;background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent);font-size:13px;font-weight:700}
-.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}.step{padding:20px;border-radius:20px;background:var(--panel);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}.step b{color:var(--accent);font-size:28px}
-.faq details{background:var(--panel);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:16px;padding:18px 20px;margin-top:12px}.faq summary{cursor:pointer;font-weight:800;min-height:28px}.faq p{color:var(--muted);line-height:1.65}
-.cta{text-align:center;padding:56px 24px;border-radius:30px;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 28%,var(--panel)),color-mix(in srgb,var(--accent2) 24%,var(--panel)));border:1px solid color-mix(in srgb,var(--ink) 16%,transparent)}
-footer{padding:34px 0 96px;color:var(--muted);border-top:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
-.stickybar{display:none}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
-@media(max-width:820px){.links{display:none}.grid,.process{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr 1fr;gap:8px}.stat{padding:13px}.stat strong{font-size:21px}.stat span{font-size:12px}section{padding:60px 0}.stickybar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:30}.stickybar a{min-height:52px;display:grid;place-items:center;border-radius:16px;font-weight:900;background:var(--accent);color:#08110a}.stickybar a:last-child{background:var(--panel);color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 24%,transparent);backdrop-filter:blur(14px)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
-</style></head>
-<body>
-<header><div class="wrap"><nav><a class="logo" href="#top">Farhan<b>.</b> <small>#04</small></a><div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a></div><a class="btn" href="#contact">WhatsApp</a></nav></div></header>
-<main id="top">
-<section class="hero"><canvas id="scene" data-scene="ring" aria-hidden="true"></canvas><div class="wrap">
-<span class="eyebrow"><span class="dot"></span> Available for new projects · Sylhet, Bangladesh · Demo #04 Cinematic Ring</span>
-<h1>Farhan Ahmed<br><span class="grad">Photographer & Filmmaker</span></h1>
-<p class="lead">Wedding and brand stories shot with cinema light, delivered as galleries clients love to share.</p>
-<div class="actions"><a class="btn" href="#contact">Start on WhatsApp</a><a class="btn ghost" href="#work">View selected work</a></div>
-<div class="stats"><div class="stat"><strong>3+</strong><span>Demo case studies</span></div><div class="stat"><strong>48h</strong><span>Demo reply target</span></div><div class="stat"><strong>100%</strong><span>Mobile-first design</span></div></div>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Farhan Ahmed — Filmmaker · DEMO 04 Cinema</title>
+<meta name="description" content="Demo cinema portfolio for a fictional photographer-filmmaker in Sylhet.">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.6;color:#f5ead2;background:#070505;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.bar{position:fixed;left:0;right:0;height:34px;background:#000;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-family:Arial,sans-serif;font-size:11px;letter-spacing:.22em;color:#d6b25e}.bar.top{top:0;border-bottom:1px solid #2a2118}.bar.bot{bottom:0;border-top:1px solid #2a2118}
+.wrap{max-width:980px;margin:0 auto;padding:52px 18px 120px;overflow-x:clip}
+.demo{display:inline-block;background:#b91c1c;color:#fff;font-family:Arial,sans-serif;font-size:12px;font-weight:800;letter-spacing:.14em;padding:6px 11px;border-radius:3px}
+.hero{text-align:center;padding:34px 8px 10px;background:radial-gradient(80% 60% at 50% 0%,rgba(245,197,66,.22),transparent 65%)}
+.hero h1{font-size:clamp(42px,11vw,84px);line-height:.95;letter-spacing:.02em;text-transform:uppercase;margin:16px 0 8px;color:#fff8e6;text-shadow:0 4px 30px rgba(245,197,66,.35)}
+.hero h1 span{color:#e8b93e}.hero p{max-width:620px;margin:0 auto;color:#d8c9a8;font-size:18px}
+.bulbs{display:flex;justify-content:center;gap:14px;margin:22px 0;flex-wrap:wrap}.bulbs i{width:11px;height:11px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff7cc,#f5c542 60%,#92600a);box-shadow:0 0 14px 4px rgba(245,197,66,.55);animation:blink 1.6s infinite alternate}.bulbs i:nth-child(even){animation-delay:.8s;opacity:.55}
+@keyframes blink{from{opacity:.45}to{opacity:1}}
+.scene{margin:18px 0;border:1px solid #3a2c1c;background:#0d0a08;padding:10px}.scene canvas{display:block;width:100%;height:clamp(330px,56vw,520px);background:radial-gradient(90% 90% at 50% 10%,#2b1d10,#070505 70%)}.scene figcaption{text-align:center;color:#cbb98d;padding:12px 6px 4px;font-style:italic}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}.btn{min-height:54px;display:inline-flex;align-items:center;justify-content:center;padding:14px 24px;font-family:Arial,sans-serif;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:1px solid #e8b93e}.btn.gold{background:linear-gradient(180deg,#f6d365,#c9920e);color:#1a1205}.btn.ghost{color:#f0d48a;background:rgba(0,0,0,.4)}.btn.red{background:#b91c1c;border-color:#ef4444;color:#fff;width:100%}
+h2{font-size:clamp(28px,7vw,42px);text-transform:uppercase;letter-spacing:.04em;color:#fff3d6;margin:44px 0 6px}h2 em{color:#e8b93e;font-style:normal}.sub{color:#c9b992;margin-bottom:18px;max-width:680px}
+.film{background:#111;border-top:22px solid #1c1c1c;border-bottom:22px solid #1c1c1c;position:relative;margin:0 -18px;padding:14px 0}
+.film:before,.film:after{content:"";position:absolute;left:0;right:0;height:14px;background-image:repeating-linear-gradient(90deg,#e7e5e4 0 18px,transparent 18px 42px);opacity:.9}.film:before{top:-18px}.film:after{bottom:-18px}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 18px 14px;-webkit-overflow-scrolling:touch}
+.frame{flex:0 0 76%;max-width:420px;scroll-snap-align:center;min-height:230px;border:3px solid #292524;position:relative;overflow:hidden;padding:18px;display:flex;flex-direction:column;justify-content:flex-end}
+.frame b{font-size:24px;color:#fff;text-shadow:0 2px 12px #000}.frame span{color:#fde68a;font-family:Arial,sans-serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.f1{background:linear-gradient(160deg,#7f1d1d,#f59e0b 130%)}.f2{background:linear-gradient(160deg,#0f3d2e,#34d399 140%)}.f3{background:linear-gradient(160deg,#1e3a5f,#f472b6 150%)}.f4{background:linear-gradient(160deg,#3b0764,#facc15 150%)}.f5{background:linear-gradient(160deg,#111827,#0ea5e9 140%)}
+.frame:after{content:"▶";position:absolute;top:16px;right:16px;width:52px;height:52px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;font-size:20px}
+.posters{display:grid;gap:18px}@media(min-width:700px){.posters{grid-template-columns:1fr 1fr}.frame{flex-basis:44%}}
+.poster{border:1px solid #3a2c1c;background:linear-gradient(180deg,#17110b,#0d0a08);overflow:hidden}
+.art{height:240px;padding:20px;display:flex;flex-direction:column;justify-content:space-between}.art small{font-family:Arial,sans-serif;letter-spacing:.22em;color:#fde68a}.art b{font-size:34px;line-height:1;color:#fff;text-transform:uppercase;text-shadow:0 3px 16px rgba(0,0,0,.6)}
+.a1{background:radial-gradient(90% 90% at 80% 10%,#fbbf24,transparent),linear-gradient(160deg,#7f1d1d,#111)}.a2{background:radial-gradient(90% 90% at 20% 10%,#6ee7b7,transparent),linear-gradient(160deg,#064e3b,#111)}.a3{background:radial-gradient(90% 90% at 80% 0%,#f9a8d4,transparent),linear-gradient(160deg,#312e81,#111)}.a4{background:radial-gradient(90% 90% at 50% 0%,#fde68a,transparent),linear-gradient(160deg,#78350f,#111)}
+.poster .body{padding:20px}.poster p{color:#d8c9a8}.meta{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #2e2417;margin-top:14px;padding-top:12px;font-family:Arial,sans-serif;font-size:13px;color:#cbb98d}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}.filters button{min-height:48px;padding:11px 18px;border-radius:999px;border:1px solid #6b5320;background:#17110b;color:#f0d48a;font-family:Arial,sans-serif;font-weight:700}.filters button.on{background:#e8b93e;color:#1a1205}
+.book{border:2px solid #6b5320;background:linear-gradient(180deg,#1a130b,#0d0a08);padding:22px}.book h3{font-size:24px;color:#fff3d6;margin:14px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chip{min-height:52px;min-width:64px;padding:12px 16px;border:1px solid #6b5320;background:#000;color:#f5ead2;font-family:Arial,sans-serif;font-weight:700}.chip.on{background:#b91c1c;border-color:#f87171;color:#fff}.chip small{display:block;font-weight:400;color:#d8c9a8}.chip.on small{color:#fecaca}
+.summary{margin-top:20px;background:#fff8e6;color:#231806;padding:18px;border-left:8px solid #b91c1c}.summary b{display:block;font-size:20px}.summary p{color:#5b4a26}
+.cards{display:grid;gap:16px}@media(min-width:700px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{border:1px solid #3a2c1c;background:#120e0a;padding:22px}.card h3{color:#f0d48a;font-size:22px;margin-bottom:8px}.card p{color:#d8c9a8}.price{font-size:30px;color:#fff;font-weight:700}
+.credits{height:340px;overflow:hidden;border:1px solid #3a2c1c;background:#000;text-align:center;position:relative;-webkit-mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent)}
+.roll{animation:roll 26s linear infinite;padding:20px}.credits:hover .roll{animation-play-state:paused}
+@keyframes roll{from{transform:translateY(55%)}to{transform:translateY(-100%)}}
+.roll h3{color:#e8b93e;letter-spacing:.25em;text-transform:uppercase;margin:26px 0 6px;font-size:15px;font-family:Arial,sans-serif}.roll p{color:#f5ead2;font-size:20px}
+.sticky{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(44px + env(safe-area-inset-bottom));z-index:55;width:min(640px,calc(100% - 24px));display:grid;grid-template-columns:1fr 1fr;gap:10px}.sticky a{min-height:56px;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.05em;box-shadow:0 14px 34px rgba(0,0,0,.55)}.sticky .g{background:linear-gradient(180deg,#f6d365,#c9920e);color:#1a1205}.sticky .r{background:#b91c1c;color:#fff}
+footer{text-align:center;color:#a68f5f;padding:34px 8px;font-size:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.roll{transform:none;padding-top:10px}.credits{height:auto}}
+</style></head><body>
+<div class="bar top"><span>★ FARHAN AHMED ★</span><span>DEMO</span><span>SYLHET</span></div>
+<div class="bar bot"><span>NOW SHOWING</span><span>EST. DEMO</span><span>★ ★ ★</span></div>
+<main class="wrap" id="top">
+<section class="hero"><span class="demo">DEMO · FICTIONAL</span>
+<div class="bulbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<p style="letter-spacing:.3em;font-family:Arial,sans-serif;font-size:13px;color:#e8b93e">A FARHAN AHMED PRODUCTION</p>
+<h1>Farhan<br><span>Ahmed</span></h1>
+<p>Photographer &amp; filmmaker in Sylhet. Weddings, brands and love stories — shot like cinema, delivered like a premiere.</p>
+<figure class="scene"><canvas id="scene3d" aria-label="Animated 3D film reel with orbiting film frames"></canvas><figcaption>Live 3D demo — rotating metallic film reel, orbiting sprocket frames, spotlight glow. Move / touch to tilt.</figcaption></figure>
+<div class="cta"><a class="btn gold" href="#showing">▶ Now Showing</a><a class="btn ghost" href="#booking">Book a date</a></div></section>
+
+<section><h2>The <em>Film Strip</em></h2><p class="sub">Swipe sideways through demo frames — tea gardens, haor sunsets, wedding light. Replace with real stills.</p>
+<div class="film"><div class="strip">
+<article class="frame f1"><span>Frame 01 · Wedding</span><b>The First Look</b></article>
+<article class="frame f2"><span>Frame 02 · Sylhet</span><b>Tea Garden Dawn</b></article>
+<article class="frame f3"><span>Frame 03 · Portrait</span><b>Neon &amp; Rain</b></article>
+<article class="frame f4"><span>Frame 04 · Brand Film</span><b>Golden Hour Café</b></article>
+<article class="frame f5"><span>Frame 05 · Travel</span><b>Haor Blue Hour</b></article>
+</div></div></section>
+
+<section id="showing"><h2>Now <em>Showing</em></h2><p class="sub">Demo projects presented as movie posters. Filter by genre.</p>
+<div class="filters" role="group" aria-label="Filter projects">
+<button class="on" data-f="all">All films</button><button data-f="wedding">Wedding</button><button data-f="brand">Brand</button><button data-f="portrait">Portrait</button></div>
+<div class="posters">
+<article class="poster" data-cat="wedding"><div class="art a1"><small>★★★★★ · DEMO</small><b>Amber<br>Vows</b></div><div class="body"><p>A three-day Sylhet wedding filmed like a feature — holud colour, quiet tears, one unforgettable entrance.</p><div class="meta"><span>WEDDING FILM</span><span>2026 · DEMO</span></div></div></article>
+<article class="poster" data-cat="brand"><div class="art a2"><small>BRAND FILM · DEMO</small><b>Green<br>Gold</b></div><div class="body"><p>Tea estate brand story from leaf to cup, cut for Facebook, YouTube and a showroom screen.</p><div class="meta"><span>BRAND FILM</span><span>90 SEC</span></div></div></article>
+<article class="poster" data-cat="portrait"><div class="art a3"><small>PORTRAIT · DEMO</small><b>City<br>Lights</b></div><div class="body"><p>Night portraits with practical neon, rain reflections and honest skin — no plastic filters.</p><div class="meta"><span>PORTRAIT</span><span>30 FRAMES</span></div></div></article>
+<article class="poster" data-cat="wedding"><div class="art a4"><small>★★★★★ · DEMO</small><b>Haor<br>Promise</b></div><div class="body"><p>Sunrise couple session on a boat in Tanguar Haor, finished before the mist lifted.</p><div class="meta"><span>PRE-WEDDING</span><span>DEMO</span></div></div></article>
 </div></section>
-<section id="work"><div class="wrap"><h2 class="reveal">Selected work</h2><p class="sub reveal">Problem → work → outcome. All names, numbers and outcomes on this page are demo placeholders — replace with real, permitted client proof before launch.</p><div class="grid"><article class="card reveal"><div class="thumb" data-n="01"></div><span class="tag">Demo case study</span><h3>Wedding Story Film</h3><p>60-second teaser plus full film.<br><strong>Demo outcome: same-week teaser</strong></p></article><article class="card reveal"><div class="thumb" data-n="02"></div><span class="tag">Demo case study</span><h3>Restaurant Campaign</h3><p>Food photography for ads.<br><strong>Demo outcome: menu that sells visually</strong></p></article><article class="card reveal"><div class="thumb" data-n="03"></div><span class="tag">Demo case study</span><h3>Founder Portrait Series</h3><p>Editorial portraits for press.<br><strong>Demo outcome: confident personal brand</strong></p></article></div></div></section>
-<section id="services"><div class="wrap"><h2 class="reveal">Services</h2><p class="sub reveal">Clear offers so visitors know exactly what they can book.</p><div class="grid"><article class="card reveal"><span class="tag">Service 1</span><h3>Wedding Film</h3><p>Demo service description. Replace with the client's real offer, process, timeline, and starting price if they want it public.</p></article><article class="card reveal"><span class="tag">Service 2</span><h3>Brand Photography</h3><p>Demo service description. Replace with the client's real offer, process, timeline, and starting price if they want it public.</p></article><article class="card reveal"><span class="tag">Service 3</span><h3>Event Coverage</h3><p>Demo service description. Replace with the client's real offer, process, timeline, and starting price if they want it public.</p></article></div></div></section>
-<section id="process"><div class="wrap"><h2 class="reveal">Simple process</h2><div class="process">
-<div class="step reveal"><b>01</b><h3>Listen</h3><p>Goal, audience and deadline on WhatsApp.</p></div>
-<div class="step reveal"><b>02</b><h3>Preview</h3><p>Phone-first design preview for approval.</p></div>
-<div class="step reveal"><b>03</b><h3>Build</h3><p>Content, pages, forms and tracking.</p></div>
-<div class="step reveal"><b>04</b><h3>Launch</h3><p>Test every button, then publish and hand over.</p></div></div></div></section>
-<section id="faq"><div class="wrap faq"><h2 class="reveal">Questions</h2>
-<details class="reveal"><summary>How do I start?</summary><p>Tap WhatsApp and send your goal, deadline and any reference you like. Demo note: replace the placeholder contact with the client's real number.</p></details>
-<details class="reveal"><summary>Can I edit it myself later?</summary><p>Yes — the premium version can include an admin panel for text, photos, projects, prices and FAQ.</p></details>
-<details class="reveal"><summary>Is this a real person?</summary><p>No. This is demo portfolio #04 (Cinematic Ring) with fictional demo details, created to choose a design direction.</p></details>
+
+<section id="booking"><h2>Showtimes &amp; <em>Booking</em></h2><p class="sub">Pick a shoot type, date and time. The ticket summary updates instantly — demo only, no payment.</p>
+<div class="book">
+<h3>1 · Choose your film</h3><div class="chips" id="pkg">
+<button class="chip on" data-v="Wedding Film — ৳85,000 (demo)">Wedding<small>৳85,000 demo</small></button>
+<button class="chip" data-v="Brand Film — ৳45,000 (demo)">Brand<small>৳45,000 demo</small></button>
+<button class="chip" data-v="Portrait Session — ৳12,000 (demo)">Portrait<small>৳12,000 demo</small></button></div>
+<h3>2 · Pick a date</h3><div class="chips" id="dates"></div>
+<h3>3 · Pick a showtime</h3><div class="chips" id="times">
+<button class="chip" data-v="6:00 AM — sunrise light">6:00 AM<small>sunrise</small></button>
+<button class="chip on" data-v="10:00 AM — studio light">10:00 AM<small>studio</small></button>
+<button class="chip" data-v="4:30 PM — golden hour">4:30 PM<small>golden hour</small></button>
+<button class="chip" data-v="7:00 PM — night cinema">7:00 PM<small>night</small></button></div>
+<div class="summary" aria-live="polite"><span>🎟 YOUR TICKET (DEMO)</span><b id="sumTitle">Wedding Film — ৳85,000 (demo)</b><p id="sumLine">Date and time will appear here.</p></div>
+<div class="cta"><a class="btn red" href="#contact">Confirm on WhatsApp (add real number)</a></div>
 </div></section>
-<section id="contact"><div class="wrap"><div class="cta reveal"><h2>Let's build yours</h2><p class="sub" style="margin:auto">One tap to WhatsApp, or send the form details: name, service, budget range and deadline.</p><div class="actions" style="justify-content:center"><a class="btn" href="#contact" aria-label="WhatsApp placeholder">WhatsApp (add real number)</a><a class="btn ghost" href="#work">See work again</a></div></div></div></section>
+
+<section><h2>Tickets &amp; <em>Packages</em></h2><p class="sub">Demo pricing — replace with real rates, travel rules and delivery times.</p>
+<div class="cards">
+<article class="card"><h3>Portrait</h3><p class="price">৳12,000</p><p>2-hour session, 30 edited frames, online gallery in 5 days.</p></article>
+<article class="card"><h3>Brand Film</h3><p class="price">৳45,000</p><p>Half-day shoot, 90-second hero film + 3 short cuts for social.</p></article>
+<article class="card"><h3>Wedding</h3><p class="price">৳85,000</p><p>Full-day photo + film, teaser in 72 hours, feature film + album.</p></article>
+</div></section>
+
+<section><h2>About the <em>Director</em></h2><div class="card"><p>Demo bio: Farhan Ahmed is a fictional Sylhet-based photographer-filmmaker who believes every family deserves one film that feels like the day actually felt — loud, tender and golden. Six demo years, 120+ demo stories, one promise: you will cry at the teaser, in a good way.</p>
+<p style="margin-top:12px">Gear (demo): full-frame cinema cameras, fast primes, drone where permitted, backup bodies and dual-card recording on every wedding.</p></div></section>
+
+<section><h2>Rolling <em>Credits</em></h2><p class="sub">Hover / touch to pause. Reduced-motion visitors see a still list.</p>
+<div class="credits"><div class="roll">
+<h3>Directed by</h3><p>Farhan Ahmed (demo)</p>
+<h3>Starring</h3><p>Every couple who trusted the camera</p>
+<h3>Cinematography</h3><p>Golden hour, Sylhet</p>
+<h3>Edited by</h3><p>Farhan Ahmed Studio (demo)</p>
+<h3>Special thanks</h3><p>Tea gardens · Haor boatmen · Patient families</p>
+<h3>Coming soon</h3><p>Your story — book your date</p>
+</div></div></section>
+
+<section id="contact"><h2>Box <em>Office</em></h2><div class="card"><h3 style="color:#fff">Your premiere starts with a message.</h3>
+<p>Demo contact block. Add the real WhatsApp number, email and studio address before sharing.</p>
+<div class="cta" style="justify-content:flex-start"><a class="btn red" href="#contact" style="width:auto">WhatsApp (add real number)</a><a class="btn ghost" href="#top">Back to top ↑</a></div>
+<p style="margin-top:14px">Sylhet, Bangladesh (demo) · Sat–Thu, 10am–8pm · hello@example.com (demo)</p></div></section>
+<footer>DEMO 04 · Cinema concept · All names, films and prices are fictional. No popcorn was harmed.</footer>
 </main>
-<footer><div class="wrap">© Demo Portfolio #04 — Cinematic Ring · Farhan Ahmed · Sylhet, Bangladesh · Fictional demo details, replace before client launch.</div></footer>
-<div class="stickybar"><a href="#contact">WhatsApp</a><a href="#work">View Work</a></div>
+<nav class="sticky" aria-label="Quick actions"><a class="g" href="#booking">🎟 Book date</a><a class="r" href="#contact">WhatsApp*</a></nav>
 <script>
-const c=document.getElementById('scene'),x=c.getContext('2d');let W,H,t=0,mx=.5,my=.5;const scene=c.dataset.scene;
-const accent=getComputedStyle(document.documentElement).getPropertyValue('--accent').trim();
-const accent2=getComputedStyle(document.documentElement).getPropertyValue('--accent2').trim();
-const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let pts=Array.from({length:130},()=>({a:Math.random()*Math.PI*2,r:60+Math.random()*340,z:Math.random(),s:.4+Math.random()*1.8}));
-function size(){W=c.width=c.offsetWidth*devicePixelRatio;H=c.height=c.offsetHeight*devicePixelRatio}size();addEventListener('resize',size);
-addEventListener('pointermove',e=>{mx=e.clientX/innerWidth;my=e.clientY/innerHeight});
-function draw(){t+=reduced?0:.008;x.clearRect(0,0,W,H);const cx=W*(.68+(mx-.5)*.05),cy=H*(.46+(my-.5)*.05),d=devicePixelRatio;
- // glowing core
- let g=x.createRadialGradient(cx,cy,0,cx,cy,340*d);g.addColorStop(0,accent+'55');g.addColorStop(.55,accent2+'22');g.addColorStop(1,'transparent');x.fillStyle=g;x.beginPath();x.arc(cx,cy,340*d,0,7);x.fill();
- // orbit rings
- for(let i=0;i<4;i++){x.save();x.translate(cx,cy);x.rotate(t*(i%2?-.35:.45)+i*.7);x.scale(1,.34+i*.08);x.strokeStyle=(i%2?accent2:accent)+'88';x.lineWidth=1.4*d;x.beginPath();x.arc(0,0,(120+i*62)*d,0,7);x.stroke();x.restore()}
- // projected points by scene
- pts.forEach((p,i)=>{let px,py,sc=1;
-  if(scene==='tunnel'){p.z-=.0035;if(p.z<.02)p.z=1;let k=1/(p.z+.08);px=cx+Math.cos(p.a)*p.r*k*.32*d;py=cy+Math.sin(p.a)*p.r*k*.22*d;sc=k*.55}
-  else if(scene==='ring'){let a=p.a+t*1.4;px=cx+Math.cos(a)*300*d;py=cy+Math.sin(a)*105*d;sc=1.4+Math.sin(a)}
-  else if(scene==='cube'){let a=p.a+t;px=cx+Math.cos(a)*p.r*.8*d;py=cy+Math.sin(a*2)*p.r*.34*d;sc=1.2}
-  else{let a=p.a+t*(.5+p.s*.25);px=cx+Math.cos(a)*p.r*d;py=cy+Math.sin(a)*p.r*.42*d;sc=.7+p.s}
-  x.globalAlpha=.35+.65*Math.abs(Math.sin(t*2+i));x.fillStyle=i%3?accent:accent2;x.beginPath();x.arc(px,py,Math.max(1,p.s*sc*d),0,7);x.fill();x.globalAlpha=1});
- if(!reduced)requestAnimationFrame(draw)}draw();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.14});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.querySelectorAll('.card').forEach(card=>{card.addEventListener('pointermove',e=>{if(reduced)return;const r=card.getBoundingClientRect(),rx=((e.clientY-r.top)/r.height-.5)*-8,ry=((e.clientX-r.left)/r.width-.5)*10;card.style.transform=`perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-6px)`});card.addEventListener('pointerleave',()=>card.style.transform='')});
+(function(){
+"use strict";
+var state={pkg:"Wedding Film — ৳85,000 (demo)",date:"",time:"10:00 AM — studio light"};
+var dates=document.getElementById("dates");
+for(var i=1;i<=7;i++){var d=new Date();d.setDate(d.getDate()+i);
+var label=d.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"});
+var b=document.createElement("button");b.className="chip"+(i===3?" on":"");b.setAttribute("data-v",label);
+b.innerHTML=label.split(" ")[0]+"<small>"+label.split(" ").slice(1).join(" ")+"</small>";
+if(i===3)state.date=label;dates.appendChild(b);}
+function summary(){document.getElementById("sumTitle").textContent=state.pkg;
+document.getElementById("sumLine").textContent="📅 "+state.date+" · 🕐 "+state.time+" · Sylhet (demo) — confirm on WhatsApp to lock this date.";}
+function wire(id,key){document.querySelectorAll("#"+id+" .chip").forEach(function(c){c.addEventListener("click",function(){
+document.querySelectorAll("#"+id+" .chip").forEach(function(x){x.classList.remove("on");});c.classList.add("on");state[key]=c.getAttribute("data-v");summary();});});}
+wire("pkg","pkg");wire("dates","date");wire("times","time");summary();
+document.querySelectorAll(".filters button").forEach(function(btn){btn.addEventListener("click",function(){
+document.querySelectorAll(".filters button").forEach(function(x){x.classList.remove("on");});btn.classList.add("on");
+var f=btn.getAttribute("data-f");
+document.querySelectorAll(".poster").forEach(function(p){p.style.display=(f==="all"||p.getAttribute("data-cat")===f)?"":"none";});});});
+})();
+</script>
+<script>
+/* Custom canvas 3D projection (no external assets). DPR capped at 2. */
+(function(){
+"use strict";
+var cv=document.getElementById("scene3d"),ctx=cv.getContext("2d");
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var W=0,H=0,DPR=1,tiltX=0,tiltY=0,t=0.7;
+var small=window.innerWidth<520;
+var frames=[],nF=small?7:11;
+var cols=["#b91c1c","#065f46","#1e3a5f","#78350f","#581c87","#0f766e","#9a3412"];
+for(var i=0;i<nF;i++)frames.push({a:i/nF*Math.PI*2,r:1.75,c:cols[i%cols.length]});
+function resize(){DPR=Math.min(window.devicePixelRatio||1,2);var r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);ctx.setTransform(DPR,0,0,DPR,0,0);if(reduced)draw();}
+function rot(p,ax,ay){var x=p[0],y=p[1],z=p[2],c=Math.cos(ay),s=Math.sin(ay),x1=x*c+z*s,z1=-x*s+z*c;c=Math.cos(ax);s=Math.sin(ax);return[x1,y*c-z1*s,y*s+z1*c];}
+function proj(p){var d=5.4,f=Math.min(W,H)*0.94;var s=f/(d-p[2]);return[W/2+p[0]*s,H/2+p[1]*s,s,p[2]];}
+function rr(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function draw(){
+ctx.clearRect(0,0,W,H);
+/* spotlight cone + glow */
+var cone=ctx.createLinearGradient(W/2,0,W/2,H);cone.addColorStop(0,"rgba(253,224,171,.5)");cone.addColorStop(1,"rgba(253,224,171,0)");
+ctx.fillStyle=cone;ctx.beginPath();ctx.moveTo(W*.44,0);ctx.lineTo(W*.56,0);ctx.lineTo(W*.86,H);ctx.lineTo(W*.14,H);ctx.closePath();ctx.fill();
+var glow=ctx.createRadialGradient(W/2,H*.45,10,W/2,H*.45,Math.max(W,H)*.55);glow.addColorStop(0,"rgba(245,197,66,.34)");glow.addColorStop(1,"rgba(0,0,0,0)");ctx.fillStyle=glow;ctx.fillRect(0,0,W,H);
+/* floor shadow */
+ctx.save();ctx.translate(W/2,H*.9);ctx.scale(1,.2);var sh=ctx.createRadialGradient(0,0,5,0,0,W*.36);sh.addColorStop(0,"rgba(0,0,0,.75)");sh.addColorStop(1,"rgba(0,0,0,0)");ctx.fillStyle=sh;ctx.beginPath();ctx.arc(0,0,W*.36,0,7);ctx.fill();ctx.restore();
+var ay=t*.5+tiltY,ax=-.32+tiltX;
+/* orbiting frames (back half) */
+var sorted=frames.map(function(fr){var a=fr.a+t*.42;var p=rot([Math.cos(a)*fr.r,Math.sin(a*2)*.18,Math.sin(a)*fr.r*.62],ax,ay);return{fr:fr,p:proj(p)};}).sort(function(a,b){return a.p[3]-b.p[3];});
+function drawFrame(o){var w=o.p[2]*.52,h=w*.68,x=o.p[0]-w/2,y=o.p[1]-h/2;
+ctx.save();ctx.shadowColor="rgba(0,0,0,.65)";ctx.shadowBlur=20;ctx.shadowOffsetY=9;
+rr(x,y,w,h,6);ctx.fillStyle="#111";ctx.fill();ctx.shadowBlur=0;
+var g=ctx.createLinearGradient(x,y,x+w,y+h);g.addColorStop(0,"#fde68a");g.addColorStop(.35,o.fr.c);g.addColorStop(1,"#000");
+rr(x+w*.1,y+h*.14,w*.8,h*.72,4);ctx.fillStyle=g;ctx.fill();
+ctx.fillStyle="#e7e5e4";for(var k=0;k<5;k++){var hx=x+w*.08+k*w*.19;rr(hx,y+3,w*.1,5,2);ctx.fill();rr(hx,y+h-8,w*.1,5,2);ctx.fill();}
+ctx.fillStyle="rgba(255,255,255,.9)";ctx.font="700 "+Math.round(h*.22)+"px Georgia,serif";ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillText("▶",o.p[0],o.p[1]);ctx.restore();}
+sorted.filter(function(o){return o.p[3]<0;}).forEach(drawFrame);
+/* film-reel cylinder: side wall */
+var R=1.02,depth=.34,seg=56,front=[],back=[];
+for(var s2=0;s2<=seg;s2++){var a2=s2/seg*Math.PI*2+ay;
+front.push(proj(rot([Math.cos(a2)*R,Math.sin(a2)*R,depth/2],ax,0)));
+back.push(proj(rot([Math.cos(a2)*R,Math.sin(a2)*R,-depth/2],ax,0)));}
+for(var s3=0;s3<seg;s3++){var shade=.35+.65*Math.abs(Math.sin(s3/seg*Math.PI));
+ctx.beginPath();ctx.moveTo(back[s3][0],back[s3][1]);ctx.lineTo(back[s3+1][0],back[s3+1][1]);ctx.lineTo(front[s3+1][0],front[s3+1][1]);ctx.lineTo(front[s3][0],front[s3][1]);ctx.closePath();
+ctx.fillStyle="rgba("+Math.round(120*shade+40)+","+Math.round(95*shade+28)+","+Math.round(45*shade+14)+",1)";ctx.fill();}
+/* front metallic disc */
+ctx.beginPath();front.forEach(function(p,i){i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]);});ctx.closePath();
+var cx=W/2,cy=H/2,rad=Math.min(W,H)*.31;
+var mg=ctx.createRadialGradient(cx-rad*.4,cy-rad*.45,rad*.1,cx,cy,rad*1.25);
+mg.addColorStop(0,"#fff7d6");mg.addColorStop(.3,"#d9b45c");mg.addColorStop(.62,"#8a6a24");mg.addColorStop(.85,"#e8c877");mg.addColorStop(1,"#5c4512");
+ctx.fillStyle=mg;ctx.fill();ctx.strokeStyle="#f6d365";ctx.lineWidth=2;ctx.stroke();
+/* reel holes rotating */
+for(var hI=0;hI<5;hI++){var ha=ay+hI/5*Math.PI*2;var hp=proj(rot([Math.cos(ha)*.58,Math.sin(ha)*.58,depth/2+.01],ax,0));
+var hr=rad*.21;var hg=ctx.createRadialGradient(hp[0]-hr*.3,hp[1]-hr*.3,2,hp[0],hp[1],hr);
+hg.addColorStop(0,"#3a2c14");hg.addColorStop(1,"#070505");ctx.beginPath();ctx.arc(hp[0],hp[1],hr,0,7);ctx.fillStyle=hg;ctx.fill();ctx.strokeStyle="rgba(255,240,200,.75)";ctx.lineWidth=2;ctx.stroke();}
+/* hub + gloss */
+var hub=proj(rot([0,0,depth/2+.02],ax,0));
+ctx.beginPath();ctx.arc(hub[0],hub[1],rad*.17,0,7);var hubG=ctx.createRadialGradient(hub[0]-8,hub[1]-8,2,hub[0],hub[1],rad*.17);hubG.addColorStop(0,"#fff");hubG.addColorStop(.5,"#c9920e");hubG.addColorStop(1,"#6b4e0e");ctx.fillStyle=hubG;ctx.fill();
+ctx.save();ctx.beginPath();ctx.arc(cx,cy,rad,0,7);ctx.clip();
+var sweep=((t*.3)%1.7)-.35;var lg=ctx.createLinearGradient(W*sweep,0,W*(sweep+.32),H);lg.addColorStop(0,"rgba(255,255,255,0)");lg.addColorStop(.5,"rgba(255,255,255,.4)");lg.addColorStop(1,"rgba(255,255,255,0)");ctx.fillStyle=lg;ctx.fillRect(0,0,W,H);ctx.restore();
+sorted.filter(function(o){return o.p[3]>=0;}).forEach(drawFrame);
+}
+function loop(){t+=0.016;draw();if(!reduced)requestAnimationFrame(loop);}
+cv.addEventListener("pointermove",function(e){var r=cv.getBoundingClientRect();tiltY=((e.clientX-r.left)/r.width-.5)*.8;tiltX=-((e.clientY-r.top)/r.height-.5)*.4;if(reduced)draw();});
+window.addEventListener("resize",resize);resize();if(reduced){draw();}else{requestAnimationFrame(loop);}
+})();
 </script></body></html>
