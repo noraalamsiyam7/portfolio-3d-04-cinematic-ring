@@ -1,6 +1,6 @@
 # Portfolio Demo 04 — Cinema / Film Portfolio
 
-Serial **04** of the portfolio demo series. **This redesign completely replaces the previous same-template (Cinematic Ring) version** — new concept, new layout, new interaction model. Local only; not published by this task.
+Serial **04** of the portfolio demo series. **This redesign completely replaces the previous same-template (Cinematic Ring) version** — new concept, new layout, new interaction model.
 
 ## Concept
 - **NEW concept name:** Cinema / Film Portfolio
@@ -37,3 +37,6 @@ Viewport meta with `viewport-fit=cover`; no horizontal overflow/clipping at 360�
 - [ ] Real WhatsApp `wa.me` link + email (replace `#contact` placeholders)
 - [ ] SEO title/description, OG image, domain, analytics
 - [ ] QA at 360/390px + desktop, slow 4G, share preview
+
+## Signature wow moment (masterpiece pass)
+Scroll velocity spins the gold film reel and drives projector-light flicker over the scene — flick faster, spin faster. Choosing a package/date/time (or Confirm) tears the red ADMIT ONE stub off the ticket summary. Magnetic buttons + warm projector cursor glow; reduced-motion disables velocity/flicker/tear animation.
